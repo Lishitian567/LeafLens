@@ -1,0 +1,377 @@
+[
+  {
+    "file": "data\\PlantDoc\\mapped\\test\\Apple___Apple_scab\\img_000001.jpg",
+    "true": "Apple___Apple_scab",
+    "predicted": "Tomato___Leaf_Mold"
+  },
+  {
+    "file": "data\\PlantDoc\\mapped\\test\\Apple___Apple_scab\\img_000002.jpg",
+    "true": "Apple___Apple_scab",
+    "predicted": "Potato___Early_blight"
+  },
+  {
+    "file": "data\\PlantDoc\\mapped\\test\\Apple___Apple_scab\\img_000003.jpg",
+    "true": "Apple___Apple_scab",
+    "predicted": "Strawberry___Leaf_scorch"
+  },
+  {
+    "file": "data\\PlantDoc\\mapped\\test\\Apple___Apple_scab\\img_000004.jpg",
+    "true": "Apple___Apple_scab",
+    "predicted": "Apple___Cedar_apple_rust"
+  },
+  {
+    "file": "data\\PlantDoc\\mapped\\test\\Apple___Apple_scab\\img_000006.jpg",
+    "true": "Apple___Apple_scab",
+    "predicted": "Apple___healthy"
+  },
+  {
+    "file": "data\\PlantDoc\\mapped\\test\\Apple___Apple_scab\\img_000010.jpg",
+    "true": "Apple___Apple_scab",
+    "predicted": "Soybean___healthy"
+  },
+  {
+    "file": "data\\PlantDoc\\mapped\\test\\Apple___Cedar_apple_rust\\img_000001.jpg",
+    "true": "Apple___Cedar_apple_rust",
+    "predicted": "Cherry_(including_sour)___healthy"
+  },
+  {
+    "file": "data\\PlantDoc\\mapped\\test\\Apple___Cedar_apple_rust\\img_000003.jpg",
+    "true": "Apple___Cedar_apple_rust",
+    "predicted": "Grape___Black_rot"
+  },
+  {
+    "file": "data\\PlantDoc\\mapped\\test\\Apple___Cedar_apple_rust\\img_000006.jpg",
+    "true": "Apple___Cedar_apple_rust",
+    "predicted": "Apple___Apple_scab"
+  },
+  {
+    "file": "data\\PlantDoc\\mapped\\test\\Apple___Cedar_apple_rust\\img_000007.jpg",
+    "true": "Apple___Cedar_apple_rust",
+    "predicted": "Apple___Apple_scab"
+  },
+  {
+    "file": "data\\PlantDoc\\mapped\\test\\Apple___healthy\\img_000001.jpg",
+    "true": "Apple___healthy",
+    "predicted": "Cherry_(including_sour)___healthy"
+  },
+  {
+    "file": "data\\PlantDoc\\mapped\\test\\Apple___healthy\\img_000005.jpg",
+    "true": "Apple___healthy",
+    "predicted": "Pepper,_bell___healthy"
+  },
+  {
+    "file": "data\\PlantDoc\\mapped\\test\\Blueberry___healthy\\img_000002.jpg",
+    "true": "Blueberry___healthy",
+    "predicted": "Tomato___Septoria_leaf_spot"
+  },
+  {
+    "file": "data\\PlantDoc\\mapped\\test\\Blueberry___healthy\\img_000006.jpg",
+    "true": "Blueberry___healthy",
+    "predicted": "Potato___Early_blight"
+  },
+  {
+    "file": "data\\PlantDoc\\mapped\\test\\Blueberry___healthy\\img_000010.jpg",
+    "true": "Blueberry___healthy",
+    "predicted": "Potato___Late_blight"
+  },
+  {
+    "file": "data\\PlantDoc\\mapped\\test\\Cherry_(including_sour)___healthy\\img_000005.jpg",
+    "true": "Cherry_(including_sour)___healthy",
+    "predicted": "Peach___healthy"
+  },
+  {
+    "file": "data\\PlantDoc\\mapped\\test\\Cherry_(including_sour)___healthy\\img_000006.jpg",
+    "true": "Cherry_(including_sour)___healthy",
+    "predicted": "Blueberry___healthy"
+  },
+  {
+    "file": "data\\PlantDoc\\mapped\\test\\Cherry_(including_sour)___healthy\\img_000007.jpg",
+    "true": "Cherry_(including_sour)___healthy",
+    "predicted": "Apple___healthy"
+  },
+  {
+    "file": "data\\PlantDoc\\mapped\\test\\Cherry_(including_sour)___healthy\\img_000010.jpg",
+    "true": "Cherry_(including_sour)___healthy",
+    "predicted": "Apple___healthy"
+  },
+  {
+    "file": "data\\PlantDoc\\mapped\\test\\Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot\\img_000001.jpg",
+    "true": "Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot",
+    "predicted": "Corn_(maize)___Northern_Leaf_Blight"
+  },
+  {
+    "file": "data\\PlantDoc\\mapped\\test\\Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot\\img_000004.jpg",
+    "true": "Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot",
+    "predicted": "Corn_(maize)___Northern_Leaf_Blight"
+  },
+  {
+    "file": "data\\PlantDoc\\mapped\\test\\Corn_(maize)___Common_rust_\\img_000004.jpg",
+    "true": "Corn_(maize)___Common_rust_",
+    "predicted": "Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot"
+  },
+  {
+    "file": "data\\PlantDoc\\mapped\\test\\Corn_(maize)___Northern_Leaf_Blight\\img_000003.jpg",
+    "true": "Corn_(maize)___Northern_Leaf_Blight",
+    "predicted": "Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot"
+  },
+  {
+    "file": "data\\PlantDoc\\mapped\\test\\Corn_(maize)___Northern_Leaf_Blight\\img_000005.jpg",
+    "true": "Corn_(maize)___Northern_Leaf_Blight",
+    "predicted": "Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot"
+  },
+  {
+    "file": "data\\PlantDoc\\mapped\\test\\Corn_(maize)___Northern_Leaf_Blight\\img_000007.jpg",
+    "true": "Corn_(maize)___Northern_Leaf_Blight",
+    "predicted": "Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot"
+  },
+  {
+    "file": "data\\PlantDoc\\mapped\\test\\Corn_(maize)___Northern_Leaf_Blight\\img_000011.jpg",
+    "true": "Corn_(maize)___Northern_Leaf_Blight",
+    "predicted": "Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot"
+  },
+  {
+    "file": "data\\PlantDoc\\mapped\\test\\Corn_(maize)___Northern_Leaf_Blight\\img_000012.jpg",
+    "true": "Corn_(maize)___Northern_Leaf_Blight",
+    "predicted": "Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot"
+  },
+  {
+    "file": "data\\PlantDoc\\mapped\\test\\Peach___healthy\\img_000001.jpg",
+    "true": "Peach___healthy",
+    "predicted": "Cherry_(including_sour)___healthy"
+  },
+  {
+    "file": "data\\PlantDoc\\mapped\\test\\Peach___healthy\\img_000007.jpg",
+    "true": "Peach___healthy",
+    "predicted": "Cherry_(including_sour)___healthy"
+  },
+  {
+    "file": "data\\PlantDoc\\mapped\\test\\Pepper,_bell___Bacterial_spot\\img_000001.jpg",
+    "true": "Pepper,_bell___Bacterial_spot",
+    "predicted": "Tomato___Septoria_leaf_spot"
+  },
+  {
+    "file": "data\\PlantDoc\\mapped\\test\\Pepper,_bell___Bacterial_spot\\img_000008.jpg",
+    "true": "Pepper,_bell___Bacterial_spot",
+    "predicted": "Tomato___Septoria_leaf_spot"
+  },
+  {
+    "file": "data\\PlantDoc\\mapped\\test\\Potato___Early_blight\\img_000001.jpg",
+    "true": "Potato___Early_blight",
+    "predicted": "Potato___Late_blight"
+  },
+  {
+    "file": "data\\PlantDoc\\mapped\\test\\Potato___Early_blight\\img_000002.jpg",
+    "true": "Potato___Early_blight",
+    "predicted": "Potato___Late_blight"
+  },
+  {
+    "file": "data\\PlantDoc\\mapped\\test\\Potato___Early_blight\\img_000004.jpg",
+    "true": "Potato___Early_blight",
+    "predicted": "Tomato___Early_blight"
+  },
+  {
+    "file": "data\\PlantDoc\\mapped\\test\\Potato___Early_blight\\img_000005.jpg",
+    "true": "Potato___Early_blight",
+    "predicted": "Tomato___Early_blight"
+  },
+  {
+    "file": "data\\PlantDoc\\mapped\\test\\Potato___Early_blight\\img_000006.jpg",
+    "true": "Potato___Early_blight",
+    "predicted": "Potato___Late_blight"
+  },
+  {
+    "file": "data\\PlantDoc\\mapped\\test\\Potato___Early_blight\\img_000008.jpg",
+    "true": "Potato___Early_blight",
+    "predicted": "Apple___Cedar_apple_rust"
+  },
+  {
+    "file": "data\\PlantDoc\\mapped\\test\\Potato___Late_blight\\img_000001.jpg",
+    "true": "Potato___Late_blight",
+    "predicted": "Potato___Early_blight"
+  },
+  {
+    "file": "data\\PlantDoc\\mapped\\test\\Potato___Late_blight\\img_000002.jpg",
+    "true": "Potato___Late_blight",
+    "predicted": "Tomato___Late_blight"
+  },
+  {
+    "file": "data\\PlantDoc\\mapped\\test\\Potato___Late_blight\\img_000003.jpg",
+    "true": "Potato___Late_blight",
+    "predicted": "Pepper,_bell___healthy"
+  },
+  {
+    "file": "data\\PlantDoc\\mapped\\test\\Potato___Late_blight\\img_000004.jpg",
+    "true": "Potato___Late_blight",
+    "predicted": "Tomato___Late_blight"
+  },
+  {
+    "file": "data\\PlantDoc\\mapped\\test\\Potato___Late_blight\\img_000007.jpg",
+    "true": "Potato___Late_blight",
+    "predicted": "Potato___Early_blight"
+  },
+  {
+    "file": "data\\PlantDoc\\mapped\\test\\Soybean___healthy\\img_000001.jpg",
+    "true": "Soybean___healthy",
+    "predicted": "Potato___Early_blight"
+  },
+  {
+    "file": "data\\PlantDoc\\mapped\\test\\Soybean___healthy\\img_000004.jpg",
+    "true": "Soybean___healthy",
+    "predicted": "Raspberry___healthy"
+  },
+  {
+    "file": "data\\PlantDoc\\mapped\\test\\Tomato___Bacterial_spot\\img_000002.jpg",
+    "true": "Tomato___Bacterial_spot",
+    "predicted": "Tomato___Early_blight"
+  },
+  {
+    "file": "data\\PlantDoc\\mapped\\test\\Tomato___Bacterial_spot\\img_000005.jpg",
+    "true": "Tomato___Bacterial_spot",
+    "predicted": "Tomato___Septoria_leaf_spot"
+  },
+  {
+    "file": "data\\PlantDoc\\mapped\\test\\Tomato___Bacterial_spot\\img_000006.jpg",
+    "true": "Tomato___Bacterial_spot",
+    "predicted": "Tomato___Septoria_leaf_spot"
+  },
+  {
+    "file": "data\\PlantDoc\\mapped\\test\\Tomato___Bacterial_spot\\img_000007.jpg",
+    "true": "Tomato___Bacterial_spot",
+    "predicted": "Pepper,_bell___Bacterial_spot"
+  },
+  {
+    "file": "data\\PlantDoc\\mapped\\test\\Tomato___Bacterial_spot\\img_000008.jpg",
+    "true": "Tomato___Bacterial_spot",
+    "predicted": "Tomato___Septoria_leaf_spot"
+  },
+  {
+    "file": "data\\PlantDoc\\mapped\\test\\Tomato___Bacterial_spot\\img_000009.jpg",
+    "true": "Tomato___Bacterial_spot",
+    "predicted": "Tomato___Septoria_leaf_spot"
+  },
+  {
+    "file": "data\\PlantDoc\\mapped\\test\\Tomato___Early_blight\\img_000001.jpg",
+    "true": "Tomato___Early_blight",
+    "predicted": "Tomato___Septoria_leaf_spot"
+  },
+  {
+    "file": "data\\PlantDoc\\mapped\\test\\Tomato___Early_blight\\img_000008.jpg",
+    "true": "Tomato___Early_blight",
+    "predicted": "Potato___Early_blight"
+  },
+  {
+    "file": "data\\PlantDoc\\mapped\\test\\Tomato___Late_blight\\img_000003.jpg",
+    "true": "Tomato___Late_blight",
+    "predicted": "Tomato___healthy"
+  },
+  {
+    "file": "data\\PlantDoc\\mapped\\test\\Tomato___Late_blight\\img_000004.jpg",
+    "true": "Tomato___Late_blight",
+    "predicted": "Potato___Early_blight"
+  },
+  {
+    "file": "data\\PlantDoc\\mapped\\test\\Tomato___Late_blight\\img_000005.jpg",
+    "true": "Tomato___Late_blight",
+    "predicted": "Potato___Late_blight"
+  },
+  {
+    "file": "data\\PlantDoc\\mapped\\test\\Tomato___Late_blight\\img_000006.jpg",
+    "true": "Tomato___Late_blight",
+    "predicted": "Potato___Late_blight"
+  },
+  {
+    "file": "data\\PlantDoc\\mapped\\test\\Tomato___Late_blight\\img_000007.jpg",
+    "true": "Tomato___Late_blight",
+    "predicted": "Tomato___Bacterial_spot"
+  },
+  {
+    "file": "data\\PlantDoc\\mapped\\test\\Tomato___Late_blight\\img_000009.jpg",
+    "true": "Tomato___Late_blight",
+    "predicted": "Tomato___Leaf_Mold"
+  },
+  {
+    "file": "data\\PlantDoc\\mapped\\test\\Tomato___Leaf_Mold\\img_000003.jpg",
+    "true": "Tomato___Leaf_Mold",
+    "predicted": "Corn_(maize)___Common_rust_"
+  },
+  {
+    "file": "data\\PlantDoc\\mapped\\test\\Tomato___Leaf_Mold\\img_000004.jpg",
+    "true": "Tomato___Leaf_Mold",
+    "predicted": "Apple___Apple_scab"
+  },
+  {
+    "file": "data\\PlantDoc\\mapped\\test\\Tomato___Leaf_Mold\\img_000006.jpg",
+    "true": "Tomato___Leaf_Mold",
+    "predicted": "Tomato___Early_blight"
+  },
+  {
+    "file": "data\\PlantDoc\\mapped\\test\\Tomato___Septoria_leaf_spot\\img_000002.jpg",
+    "true": "Tomato___Septoria_leaf_spot",
+    "predicted": "Potato___Early_blight"
+  },
+  {
+    "file": "data\\PlantDoc\\mapped\\test\\Tomato___Septoria_leaf_spot\\img_000008.jpg",
+    "true": "Tomato___Septoria_leaf_spot",
+    "predicted": "Potato___Early_blight"
+  },
+  {
+    "file": "data\\PlantDoc\\mapped\\test\\Tomato___Septoria_leaf_spot\\img_000011.jpg",
+    "true": "Tomato___Septoria_leaf_spot",
+    "predicted": "Tomato___Early_blight"
+  },
+  {
+    "file": "data\\PlantDoc\\mapped\\test\\Tomato___Tomato_Yellow_Leaf_Curl_Virus\\img_000002.jpg",
+    "true": "Tomato___Tomato_Yellow_Leaf_Curl_Virus",
+    "predicted": "Tomato___healthy"
+  },
+  {
+    "file": "data\\PlantDoc\\mapped\\test\\Tomato___Tomato_Yellow_Leaf_Curl_Virus\\img_000004.jpg",
+    "true": "Tomato___Tomato_Yellow_Leaf_Curl_Virus",
+    "predicted": "Tomato___Tomato_mosaic_virus"
+  },
+  {
+    "file": "data\\PlantDoc\\mapped\\test\\Tomato___Tomato_mosaic_virus\\img_000001.jpg",
+    "true": "Tomato___Tomato_mosaic_virus",
+    "predicted": "Tomato___healthy"
+  },
+  {
+    "file": "data\\PlantDoc\\mapped\\test\\Tomato___Tomato_mosaic_virus\\img_000002.jpg",
+    "true": "Tomato___Tomato_mosaic_virus",
+    "predicted": "Squash___Powdery_mildew"
+  },
+  {
+    "file": "data\\PlantDoc\\mapped\\test\\Tomato___Tomato_mosaic_virus\\img_000003.jpg",
+    "true": "Tomato___Tomato_mosaic_virus",
+    "predicted": "Tomato___Leaf_Mold"
+  },
+  {
+    "file": "data\\PlantDoc\\mapped\\test\\Tomato___Tomato_mosaic_virus\\img_000005.jpg",
+    "true": "Tomato___Tomato_mosaic_virus",
+    "predicted": "Pepper,_bell___healthy"
+  },
+  {
+    "file": "data\\PlantDoc\\mapped\\test\\Tomato___Tomato_mosaic_virus\\img_000007.jpg",
+    "true": "Tomato___Tomato_mosaic_virus",
+    "predicted": "Pepper,_bell___healthy"
+  },
+  {
+    "file": "data\\PlantDoc\\mapped\\test\\Tomato___Tomato_mosaic_virus\\img_000008.jpg",
+    "true": "Tomato___Tomato_mosaic_virus",
+    "predicted": "Tomato___Late_blight"
+  },
+  {
+    "file": "data\\PlantDoc\\mapped\\test\\Tomato___healthy\\img_000004.jpg",
+    "true": "Tomato___healthy",
+    "predicted": "Pepper,_bell___healthy"
+  },
+  {
+    "file": "data\\PlantDoc\\mapped\\test\\Tomato___healthy\\img_000006.jpg",
+    "true": "Tomato___healthy",
+    "predicted": "Tomato___Tomato_Yellow_Leaf_Curl_Virus"
+  },
+  {
+    "file": "data\\PlantDoc\\mapped\\test\\Tomato___healthy\\img_000007.jpg",
+    "true": "Tomato___healthy",
+    "predicted": "Tomato___Bacterial_spot"
+  }
+]

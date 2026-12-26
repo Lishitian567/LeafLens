@@ -1,0 +1,268 @@
+{
+  "Apple___Apple_scab": {
+    "photo": "/media/00.jpg",
+    "type": "真菌病害",
+    "symptoms": "叶面出现橄榄绿色、略带绒感的斑块，随后逐渐转深褐色。",
+    "compare": "留意斑块边缘的绒状质感。若主要是亮橙色圆斑，可对照苹果雪松锈病。",
+    "source": "https://extension.illinois.edu/plant-problems/apple-scab"
+  },
+  "Apple___Black_rot": {
+    "photo": "/media/01.jpg",
+    "type": "真菌病害",
+    "symptoms": "小斑逐渐形成浅褐色中心和较深的紫褐色外圈，形似蛙眼。",
+    "compare": "黑腐病在叶片上不一定呈黑色。可放大观察中心与边缘的颜色差别。",
+    "source": "https://extension.psu.edu/pome-fruit-disease-black-rot-and-frogeye-leaf-spot"
+  },
+  "Apple___Cedar_apple_rust": {
+    "photo": "/media/02.jpg",
+    "type": "真菌病害",
+    "symptoms": "叶面有醒目的黄橙色近圆形斑点，叶背对应位置有时出现小突起。",
+    "compare": "对照同一处的叶片正反面，区分橙黄色斑块和疮痂病的暗色绒斑。",
+    "source": "https://content.ces.ncsu.edu/cedar-apple-rusts"
+  },
+  "Apple___healthy": {
+    "photo": "/media/03.jpg",
+    "type": "健康参考",
+    "symptoms": "苹果叶面未见明显的橄榄色斑块、蛙眼状斑或橙黄色斑点。",
+    "compare": "健康候选仅反映照片中可见的部分，请同时查看新叶、老叶和叶背。",
+    "source": null
+  },
+  "Blueberry___healthy": {
+    "photo": "/media/04.jpg",
+    "type": "健康参考",
+    "symptoms": "这张照片中的蓝莓叶片更接近模型收录的健康样本。",
+    "compare": "模型对该作物只有健康一类，不能据此排除病害。请对照其他叶片和叶背。",
+    "source": null
+  },
+  "Cherry_(including_sour)___Powdery_mildew": {
+    "photo": "/media/05.jpg",
+    "type": "真菌病害",
+    "symptoms": "嫩叶可见白色粉状斑块，常在叶背较明显，叶缘可能向上卷。",
+    "compare": "检查嫩叶背面和卷曲部位。反光或叶面的残留物也可能形成白斑。",
+    "source": "https://treefruit.wsu.edu/disease-management/cherry-powdery-mildew/"
+  },
+  "Cherry_(including_sour)___healthy": {
+    "photo": "/media/06.jpg",
+    "type": "健康参考",
+    "symptoms": "樱桃叶片未见明显的成片白粉或相关卷曲表现。",
+    "compare": "健康候选仅反映照片中可见的部分，请同时查看新叶、老叶和叶背。",
+    "source": null
+  },
+  "Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot": {
+    "photo": "/media/07.jpg",
+    "type": "真菌病害",
+    "symptoms": "叶脉之间有灰褐色长方形斑块，边缘较直，常与叶脉平行。",
+    "compare": "对比玉米大斑病的长梭形病斑，留意斑块是否被两侧叶脉限制。",
+    "source": "https://extension.umn.edu/agriculture/crop-production/corn/gray-leaf-spot-on-corn"
+  },
+  "Corn_(maize)___Common_rust_": {
+    "photo": "/media/08.jpg",
+    "type": "真菌病害",
+    "symptoms": "叶片正反面可见分散的锈褐色小疱，部分呈长圆形。",
+    "compare": "侧光下留意斑点是否隆起。灰斑病的斑块通常较平，呈长方形。",
+    "source": "https://extension.umn.edu/agriculture/crop-production/corn/common-rust-on-corn"
+  },
+  "Corn_(maize)___Northern_Leaf_Blight": {
+    "photo": "/media/09.jpg",
+    "type": "真菌病害",
+    "symptoms": "叶片出现浅灰绿色至褐色的长梭形斑，形似小舟，两端渐尖。",
+    "compare": "对照灰斑病时看两端形状和宽度，大斑病的斑块可跨过多条叶脉。",
+    "source": "https://extension.umn.edu/agriculture/crop-production/corn/northern-corn-leaf-blight"
+  },
+  "Corn_(maize)___healthy": {
+    "photo": "/media/10.jpg",
+    "type": "健康参考",
+    "symptoms": "玉米叶片未见明显的锈褐色疱点、长方形斑或长梭形斑。",
+    "compare": "健康候选仅反映照片中可见的部分，请同时查看新叶、老叶和叶背。",
+    "source": null
+  },
+  "Grape___Black_rot": {
+    "photo": "/media/11.jpg",
+    "type": "真菌病害",
+    "symptoms": "叶面先出现红褐色圆斑，随后中心变浅，可见细小的黑点。",
+    "compare": "放大斑点内部，留意黑点是否散布在较浅的斑面上。",
+    "source": "https://extension.psu.edu/grape-disease-black-rot"
+  },
+  "Grape___Esca_(Black_Measles)": {
+    "photo": "/media/12.jpg",
+    "type": "真菌病害",
+    "symptoms": "叶脉间出现黄色或红褐色条带，部分组织干枯，常保留绿色叶脉。",
+    "compare": "这种条纹与缺素或其他生理问题可能相似。单张叶片无法判断枝干状况。",
+    "source": "https://ipm.ucanr.edu/agriculture/grape/esca-black-measles/"
+  },
+  "Grape___Leaf_blight_(Isariopsis_Leaf_Spot)": {
+    "photo": "/media/13.jpg",
+    "type": "真菌病害",
+    "symptoms": "叶面出现黄褐色至深褐色不规则斑点，多个斑点可连成干脆的枯斑。",
+    "compare": "查看斑块是否连片。若以浅色圆斑和斑内黑点为主，可对照葡萄黑腐病。",
+    "source": "https://www.canr.msu.edu/grapes/uploads/files/GrapeGuide-PDF-final2020.pdf#page=85"
+  },
+  "Grape___healthy": {
+    "photo": "/media/14.jpg",
+    "type": "健康参考",
+    "symptoms": "葡萄叶片未见明显的褐色圆斑、脉间条带或成片枯斑。",
+    "compare": "健康候选仅反映照片中可见的部分，请同时查看新叶、老叶和叶背。",
+    "source": null
+  },
+  "Orange___Haunglongbing_(Citrus_greening)": {
+    "photo": "/media/15.jpg",
+    "type": "细菌病害",
+    "symptoms": "叶面出现不规则的黄绿斑驳，主叶脉两侧的斑纹常不对称。",
+    "compare": "缺素也可能造成黄叶。模型没有柑橘健康对照类，疑似情况请交由当地植保机构核实。",
+    "source": "https://www.aphis.usda.gov/plant-pests-diseases/citrus-diseases/citrus-greening-and-asian-citrus-psyllid"
+  },
+  "Peach___Bacterial_spot": {
+    "photo": "/media/16.jpg",
+    "type": "细菌病害",
+    "symptoms": "叶片上出现小的深色斑点，周围可发黄，坏死组织脱落后留下穿孔。",
+    "compare": "穿孔也可能来自虫咬或其他叶斑问题。留意孔洞边缘和周围仍完整的小斑点。",
+    "source": "https://www.canr.msu.edu/ipm/agriculture/fruit/bacterial_spot_of_peach_and_plum"
+  },
+  "Peach___healthy": {
+    "photo": "/media/17.jpg",
+    "type": "健康参考",
+    "symptoms": "桃叶未见明显的小型暗斑、黄晕或斑点脱落后的穿孔。",
+    "compare": "健康候选仅反映照片中可见的部分，请同时查看新叶、老叶和叶背。",
+    "source": null
+  },
+  "Pepper,_bell___Bacterial_spot": {
+    "photo": "/media/18.jpg",
+    "type": "细菌病害",
+    "symptoms": "叶片上可见小而褐色的近圆形斑点，数量较多时叶片可能发黄。",
+    "compare": "小斑点与其他叶斑病外观接近。对照多片叶子，注意斑点大小、形状和边缘。",
+    "source": "https://extension.umn.edu/agriculture/specialty-crops/vegetable-farming/disease-and-insect-management/bacterial-spot-of-tomato-and-pepper"
+  },
+  "Pepper,_bell___healthy": {
+    "photo": "/media/19.jpg",
+    "type": "健康参考",
+    "symptoms": "甜椒叶片未见明显密集的褐色小斑。",
+    "compare": "健康候选仅反映照片中可见的部分，请同时查看新叶、老叶和叶背。",
+    "source": null
+  },
+  "Potato___Early_blight": {
+    "photo": "/media/20.jpg",
+    "type": "真菌病害",
+    "symptoms": "老叶常先出现褐色斑点，斑内可见一圈圈深浅相间的纹路。",
+    "compare": "若斑块不规则、边缘带水渍感且没有清楚轮纹，可对照马铃薯晚疫病。",
+    "source": "https://extension.umn.edu/agriculture/specialty-crops/vegetable-farming/disease-management/early-blight-in-tomato-and-potato"
+  },
+  "Potato___Late_blight": {
+    "photo": "/media/21.jpg",
+    "type": "卵菌病害",
+    "symptoms": "叶片出现较大的不规则深褐色斑块，边缘可呈灰绿色或水渍状。",
+    "compare": "检查病斑边缘和叶背。早疫病更常出现清楚的同心轮纹。",
+    "source": "https://extension.umn.edu/agriculture/specialty-crops/vegetable-farming/disease-management/late-blight"
+  },
+  "Potato___healthy": {
+    "photo": "/media/22.jpg",
+    "type": "健康参考",
+    "symptoms": "马铃薯叶片未见明显的同心轮斑或不规则水渍状大斑。",
+    "compare": "健康候选仅反映照片中可见的部分，请同时查看新叶、老叶和叶背。",
+    "source": null
+  },
+  "Raspberry___healthy": {
+    "photo": "/media/23.jpg",
+    "type": "健康参考",
+    "symptoms": "这张照片中的覆盆子叶片更接近模型收录的健康样本。",
+    "compare": "模型对该作物只有健康一类，不能据此排除病害。请对照其他叶片和叶背。",
+    "source": null
+  },
+  "Soybean___healthy": {
+    "photo": "/media/24.jpg",
+    "type": "健康参考",
+    "symptoms": "这张照片中的大豆叶片更接近模型收录的健康样本。",
+    "compare": "模型对该作物只有健康一类，不能据此排除病害。请对照其他叶片和叶背。",
+    "source": null
+  },
+  "Squash___Powdery_mildew": {
+    "photo": "/media/25.jpg",
+    "type": "真菌病害",
+    "symptoms": "叶片正面或背面可见白色粉状斑点，部分连成片，下面的叶色可能变黄。",
+    "compare": "有些南瓜品种本身就有银白色叶纹。观察白色部分是否沿叶脉规则分布。模型缺少南瓜健康对照类。",
+    "source": "https://extension.umn.edu/agriculture/specialty-crops/vegetable-farming/disease-and-insect-management/powdery-mildew-of-cucurbits"
+  },
+  "Strawberry___Leaf_scorch": {
+    "photo": "/media/26.jpg",
+    "type": "真菌病害",
+    "symptoms": "叶片上有紫色至褐色小斑，斑点密集时叶面泛红，叶缘呈焦枯状。",
+    "compare": "观察斑点中心是否仍为深色。若中心明显发白，还需考虑其他草莓叶斑病。",
+    "source": "https://ipm.ucanr.edu/home-and-landscape/leaf-scorch-of-strawberries/"
+  },
+  "Strawberry___healthy": {
+    "photo": "/media/27.jpg",
+    "type": "健康参考",
+    "symptoms": "草莓叶片未见明显的紫褐色密集小斑或焦枯叶缘。",
+    "compare": "健康候选仅反映照片中可见的部分，请同时查看新叶、老叶和叶背。",
+    "source": null
+  },
+  "Tomato___Bacterial_spot": {
+    "photo": "/media/28.jpg",
+    "type": "细菌病害",
+    "symptoms": "叶面散布深褐色小斑，形状可不规则，多个斑点有时连成片。",
+    "compare": "与细菌性斑疹很难仅凭叶片区分。若有明显同心轮纹，可对照早疫病。",
+    "source": "https://extension.umn.edu/agriculture/specialty-crops/vegetable-farming/disease-and-insect-management/bacterial-spot-of-tomato-and-pepper"
+  },
+  "Tomato___Early_blight": {
+    "photo": "/media/29.jpg",
+    "type": "真菌病害",
+    "symptoms": "较老的叶片上常见带同心轮纹的褐色斑块，周围叶色可能发黄。",
+    "compare": "与番茄斑枯病相比，单个斑块通常较大。靶斑病也可有轮纹，不能仅凭环形下结论。",
+    "source": "https://extension.umn.edu/agriculture/specialty-crops/vegetable-farming/disease-management/early-blight-in-tomato-and-potato"
+  },
+  "Tomato___Late_blight": {
+    "photo": "/media/30.jpg",
+    "type": "卵菌病害",
+    "symptoms": "不规则灰绿色或深褐色斑块可跨越主要叶脉，边缘常有水渍感。",
+    "compare": "留意叶背斑块边缘是否有白色霉状物。早疫病更常见同心轮纹。",
+    "source": "https://extension.umn.edu/agriculture/specialty-crops/vegetable-farming/disease-management/late-blight"
+  },
+  "Tomato___Leaf_Mold": {
+    "photo": "/media/31.jpg",
+    "type": "真菌病害",
+    "symptoms": "叶片正面出现边界较模糊的淡黄色斑块，叶背对应位置可见橄榄褐色绒层。",
+    "compare": "只看正面的黄斑容易与缺素混淆。请对照同一处的叶背。",
+    "source": "https://extension.umn.edu/agriculture/specialty-crops/vegetable-farming/disease-management/tomato-leaf-mold"
+  },
+  "Tomato___Septoria_leaf_spot": {
+    "photo": "/media/32.jpg",
+    "type": "真菌病害",
+    "symptoms": "下部叶片常见大量小圆斑，边缘深褐，中心灰白，有时能看到针尖样黑点。",
+    "compare": "早疫病斑块通常更大，轮纹较明显。放大查看浅色中心和细小黑点。",
+    "source": "https://extension.umn.edu/garden-and-home/yard-and-garden/yard-and-garden-problems/tomato-leaf-spot-diseases"
+  },
+  "Tomato___Spider_mites Two-spotted_spider_mite": {
+    "photo": "/media/33.jpg",
+    "type": "螨害",
+    "symptoms": "叶面散布密集的黄白色针尖状小点，严重时泛铜色，叶背可能有细丝。",
+    "compare": "这种损伤来自叶螨。可用放大镜查看叶背，区分密集失绿点与有边界的坏死斑。",
+    "source": "https://ipm.cahnr.uconn.edu/tomato-spider-mites/"
+  },
+  "Tomato___Target_Spot": {
+    "photo": "/media/34.jpg",
+    "type": "真菌病害",
+    "symptoms": "小褐斑可扩大为中心浅褐、外缘较深的斑块，部分斑块内有轮纹。",
+    "compare": "早疫病也有轮纹。仅凭叶片上的靶状斑很难可靠区分两者。",
+    "source": "https://ask.ifas.ufl.edu/publication/pp351"
+  },
+  "Tomato___Tomato_Yellow_Leaf_Curl_Virus": {
+    "photo": "/media/35.jpg",
+    "type": "病毒病害",
+    "symptoms": "新叶变小、皱缩，叶缘向上卷曲，叶缘或叶脉间出现黄化。",
+    "compare": "高温和水分胁迫也可能造成卷叶。注意是否伴随新叶持续黄化和植株矮小。",
+    "source": "https://ipm.ucanr.edu/agriculture/tomato/tomato-yellow-leaf-curl/"
+  },
+  "Tomato___Tomato_mosaic_virus": {
+    "photo": "/media/36.jpg",
+    "type": "病毒病害",
+    "symptoms": "叶片可出现深浅绿色相间的花叶斑驳，部分叶片皱缩或变形。",
+    "compare": "多种病毒和生理问题都可能造成花叶。仅凭照片无法确认具体病毒。",
+    "source": "https://extension.umn.edu/agriculture/specialty-crops/vegetable-farming/disease-management/tomato-viruses"
+  },
+  "Tomato___healthy": {
+    "photo": "/media/37.jpg",
+    "type": "健康参考",
+    "symptoms": "番茄叶片未见明显的轮斑、霉层、密集失绿点或异常卷曲。",
+    "compare": "健康候选仅反映照片中可见的部分，请同时查看新叶、老叶和叶背。",
+    "source": null
+  }
+}

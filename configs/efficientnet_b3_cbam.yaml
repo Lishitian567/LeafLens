@@ -1,0 +1,15 @@
+backbone: efficientnet_b3
+attention: cbam
+num_classes: 38
+batch_size: 32
+epochs: 20
+lr: 0.0001
+backbone_lr_ratio: 0.1
+weight_decay: 0.0001
+size: 224
+num_workers: 4
+seed: 42
+class_weight: true
+amp: true
+data_dir: data/PlantVillage/split
+output_dir: results/efficientnet_b3_cbam

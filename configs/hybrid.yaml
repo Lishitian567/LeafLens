@@ -1,0 +1,16 @@
+backbone: hybrid
+attention: none
+num_classes: 38
+batch_size: 32
+epochs: 60
+lr: 0.0001
+backbone_lr_ratio: 0.1
+weight_decay: 0.0001
+grad_clip: 1.0
+size: 224
+num_workers: 4
+seed: 42
+class_weight: true
+amp: true
+data_dir: data/PlantVillage/split
+output_dir: results/hybrid

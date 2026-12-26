@@ -1,0 +1,18 @@
+backbone: resnet50
+attention: se
+num_classes: 38
+batch_size: 32
+epochs: 8
+lr: 0.00003            # lower LR: the weights are already near-converged
+backbone_lr_ratio: 0.1
+weight_decay: 0.0001
+size: 224
+num_workers: 4
+seed: 42
+class_weight: true
+amp: true
+grad_clip: 1.0
+strong: true           # heavier augmentation for real-world robustness
+bg_replace: true       # replace PlantVillage's clean background at train time
+data_dir: data/combined
+output_dir: results/finetune_plantdoc

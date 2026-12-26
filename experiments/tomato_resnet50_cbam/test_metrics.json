@@ -1,0 +1,61 @@
+{
+  "metrics": {
+    "accuracy": 0.9876632801161103,
+    "macro_f1": 0.9839848949542166,
+    "macro_precision": 0.9860262537665048,
+    "macro_recall": 0.9821342044170331
+  },
+  "classification_report": "                                               precision    recall  f1-score   support\n\n                      Tomato___Bacterial_spot       0.98      1.00      0.99       337\n                        Tomato___Early_blight       0.97      0.93      0.95       155\n                         Tomato___Late_blight       0.98      0.99      0.99       292\n                           Tomato___Leaf_Mold       0.99      0.99      0.99       132\n                  Tomato___Septoria_leaf_spot       0.98      0.98      0.98       258\nTomato___Spider_mites Two-spotted_spider_mite       0.98      1.00      0.99       248\n                         Tomato___Target_Spot       0.99      0.98      0.98       186\n       Tomato___Tomato_Yellow_Leaf_Curl_Virus       1.00      0.99      1.00       839\n                 Tomato___Tomato_mosaic_virus       1.00      0.96      0.98        54\n                             Tomato___healthy       1.00      1.00      1.00       255\n\n                                     accuracy                           0.99      2756\n                                    macro avg       0.99      0.98      0.98      2756\n                                 weighted avg       0.99      0.99      0.99      2756\n",
+  "top_confusions": [
+    {
+      "true": "Tomato___Early_blight",
+      "pred": "Tomato___Septoria_leaf_spot",
+      "count": 5
+    },
+    {
+      "true": "Tomato___Early_blight",
+      "pred": "Tomato___Late_blight",
+      "count": 4
+    },
+    {
+      "true": "Tomato___Tomato_Yellow_Leaf_Curl_Virus",
+      "pred": "Tomato___Spider_mites Two-spotted_spider_mite",
+      "count": 3
+    },
+    {
+      "true": "Tomato___Tomato_Yellow_Leaf_Curl_Virus",
+      "pred": "Tomato___Bacterial_spot",
+      "count": 3
+    },
+    {
+      "true": "Tomato___Target_Spot",
+      "pred": "Tomato___Early_blight",
+      "count": 2
+    },
+    {
+      "true": "Tomato___Septoria_leaf_spot",
+      "pred": "Tomato___Early_blight",
+      "count": 2
+    },
+    {
+      "true": "Tomato___Septoria_leaf_spot",
+      "pred": "Tomato___Bacterial_spot",
+      "count": 2
+    },
+    {
+      "true": "Tomato___Tomato_mosaic_virus",
+      "pred": "Tomato___Septoria_leaf_spot",
+      "count": 1
+    },
+    {
+      "true": "Tomato___Tomato_mosaic_virus",
+      "pred": "Tomato___Leaf_Mold",
+      "count": 1
+    },
+    {
+      "true": "Tomato___Tomato_Yellow_Leaf_Curl_Virus",
+      "pred": "Tomato___Late_blight",
+      "count": 1
+    }
+  ]
+}

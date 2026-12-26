@@ -1,0 +1,24 @@
+{
+  "model": "ResNet50 + SE（真实照片增强版，推荐）",
+  "threshold": 0.5339210033416748,
+  "field": {
+    "total": 236,
+    "normal": 147,
+    "blocked": 19,
+    "warning": 70,
+    "warning_correct": 34,
+    "normal_correct": 115
+  },
+  "fixture_accepted": {
+    "china.jpg": false,
+    "flower.jpg": false,
+    "cheetah.jpg": false,
+    "cheetah1.jpg": false,
+    "lion.jpg": false,
+    "groot.jpeg": false,
+    "tower.jpg": false,
+    "hf-logo_transpng.png": false,
+    "grace_hopper.jpg": false,
+    "logo2.png": false
+  }
+}

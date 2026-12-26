@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <title>叶鉴 · 农作物叶片病害识别</title>
+  <link rel="stylesheet" href="/style.css?v=5.2">
+  <link rel="icon" href="/mark.svg">
+  <script defer src="/app.js?v=5.2"></script>
+</head>
+<body>
+<header><div class="wrap top">
+  <a class="brand" href="#identify"><img src="/mark.svg" alt="">叶鉴<span>LeafLens</span></a>
+  <nav><a href="#identify" id="navHome"><i data-icon="scan"></i>叶片识别</a><a href="#guide" id="navGuide"><i data-icon="book"></i>病害图鉴</a></nav>
+  <button id="help" class="textBtn"><i data-icon="help"></i>使用指南</button>
+</div></header>
+<main class="wrap">
+  <div id="home">
+    <section class="hero">
+      <div class="radar" aria-hidden="true"><span></span></div>
+      <h1>农作物叶片病害识别</h1>
+      <p>从一片叶子，了解作物健康状况</p>
+      <div class="stats"><span><i data-icon="sprout"></i>14 种作物</span><span><i data-icon="layers"></i>38 个类别</span><span><i data-icon="chip"></i><b id="modelCount">9</b> 个模型</span></div>
+    </section>
+    <div class="desk">
+      <section class="panel input">
+        <div class="between photoHeader">
+          <h2><i data-icon="photo"></i>叶片照片</h2>
+          <div class="photoActions">
+            <button id="paste" title="粘贴图片（Ctrl + V）"><i data-icon="paste"></i>粘贴图片</button>
+            <button id="camera"><i data-icon="camera"></i>拍摄照片</button>
+          </div>
+        </div>
+        <p id="inputNote" role="status" hidden></p>
+        <input type="file" hidden accept="image/jpeg,image/png,image/webp" id="file">
+        <div class="drop" id="drop">
+          <button id="choose">
+            <span class="uploadIcon"><i data-icon="upload"></i></span>
+            <strong>拖放照片到这里，或<span>点击上传</span></strong>
+            <small>可按 Ctrl + V 粘贴图片 · JPG、PNG、WebP ≤ 12 MB</small>
+          </button>
+          <img id="preview" alt="上传的叶片" hidden>
+          <div id="tools" hidden><button id="replace"><i data-icon="refresh"></i>更换</button><button id="clear" aria-label="清除照片"><i data-icon="close"></i></button></div>
+        </div>
+        <div class="examples"><span>试试示例</span><div id="sampleList"></div></div>
+        <div class="fields">
+          <label>作物种类<select id="crop" aria-label="作物种类"></select></label>
+          <label>识别模型<select id="model" aria-label="识别模型"></select></label>
+        </div>
+        <button class="primary" id="run"><i data-icon="scan"></i><span>开始识别</span></button>
+      </section>
+      <section class="panel results">
+        <div class="between"><h2><i data-icon="result"></i>识别结果</h2><span id="status" class="badge">等待上传</span></div>
+        <div id="report" aria-live="polite">
+          <div id="empty">
+            <img src="/leaf.svg" alt="">
+            <h3>等待上传叶片照片</h3>
+            <p>识别后将展示候选病害、症状和关注区域</p>
+          </div>
+        </div>
+        <div class="hint" id="hint"><i data-icon="bulb"></i><div><b>拍摄建议</b><p>选择光线充足的环境，让单片叶子居中，拍清叶缘和病斑。</p></div></div>
+      </section>
+    </div>
+    <section id="cam" class="panel" hidden>
+      <div class="between"><h2><i data-icon="scan"></i>模型关注区域</h2><span id="camName"></span></div>
+      <div class="maps">
+        <figure><img id="original" alt="原图"><figcaption>原图<a download="叶片原图.png">下载</a></figcaption></figure>
+        <figure><img id="heat" alt="热力图"><figcaption>Grad-CAM 热力图<a download="热力图.png">下载</a></figcaption></figure>
+        <figure><canvas id="overlay" aria-label="热力叠加图"></canvas><figcaption>叠加图<a id="save" download="叠加图.png">下载</a></figcaption></figure>
+      </div>
+      <div class="camFoot"><span>弱 <span class="scale"></span> 强</span>
+        <label>热力图不透明度 <input type="range" min="0" max="100" value="55" id="opacity"><output id="percent">55%</output></label></div>
+      <p class="muted">颜色越暖，区域对第一候选的正向贡献越大。深灰色边缘未参与识别。热力图无法确定病斑轮廓或严重程度。</p>
+    </section>
+  </div>
+  <section id="library" hidden>
+    <h1>病害图鉴</h1><p class="muted">按作物、名称或症状查找，点击卡片对照叶片特征。</p>
+    <div class="filters">
+      <label><i data-icon="search"></i><input id="query" type="search" placeholder="搜索病害、作物或症状" aria-label="搜索图鉴"></label>
+      <select id="species" aria-label="按作物筛选"></select>
+      <select id="kind" aria-label="按类别筛选"></select>
+    </div>
+    <div class="between"><p id="count" aria-live="polite"></p><button id="reset" class="textBtn"><i data-icon="refresh"></i>重置筛选</button></div>
+    <div id="grid"></div>
+  </section>
+  <footer>计算机视觉导论 · 第 9 组 <span>识别结果仅供参考，确诊请咨询当地植保人员。</span></footer>
+</main>
+<dialog id="dialog" aria-labelledby="dialogTitle"><button id="close" aria-label="关闭"><i data-icon="close"></i></button><div id="content"></div></dialog>
+<dialog id="cameraDialog" aria-labelledby="cameraTitle">
+  <h2 id="cameraTitle"><i data-icon="camera"></i>拍摄照片</h2>
+  <video id="live" autoplay muted playsinline hidden></video>
+  <canvas id="still" hidden aria-label="拍摄预览"></canvas>
+  <p id="cameraTip" role="status"></p>
+  <div class="cameraActions">
+    <button id="cancelCamera">取消</button>
+    <button id="retryCamera" hidden>重拍</button>
+    <button id="shutter" class="primary" disabled>拍照</button>
+    <button id="usePhoto" class="primary" hidden>使用照片</button>
+  </div>
+</dialog>
+<noscript>请启用浏览器的 JavaScript 后使用识别功能。</noscript>
+</body></html>

@@ -1,0 +1,26 @@
+# Deep learning (install the +cu121 wheels manually for CUDA, see README)
+torch==2.5.1
+torchvision==0.20.1
+
+# Data / image
+numpy
+opencv-python
+pillow
+
+# Traditional baseline
+scikit-learn
+
+# Metrics / logging / plotting
+tqdm
+matplotlib
+seaborn
+
+# Config
+pyyaml
+
+# Web UI (optional, for src/app.py)
+gradio>=6,<7
+fastapi
+uvicorn
+python-multipart
+httpx

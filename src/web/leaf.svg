@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 244 172" fill="none">
+<defs>
+<linearGradient id="a" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#c9eb9b"/><stop offset="1" stop-color="#60bb88"/></linearGradient>
+<linearGradient id="b" x1="0" x2=".6" y1="0" y2="1"><stop stop-color="#94d99a"/><stop offset="1" stop-color="#2a966d"/></linearGradient>
+</defs>
+<circle cx="122" cy="86" r="79" fill="#f3f9f4"/><circle cx="122" cy="86" r="65" stroke="#b5dac4" stroke-dasharray="3 5"/>
+<ellipse cx="121" cy="142" rx="43" ry="4" fill="#156448" opacity=".09"/>
+<path d="M91 120Q65 67 126 53Q151 48 163 35Q174 114 125 121Q107 125 91 120" fill="url(#a)"/>
+<path d="M91 120C114 84 143 81 163 35Q174 114 125 121Q107 125 91 120" fill="url(#b)"/>
+<g stroke="white" stroke-width="1.8" stroke-linecap="round" opacity=".9">
+<path d="M91 120C114 84 143 81 161 40M108 99L109 69M108 99Q130 101 148 94M132 78L133 59M132 78L151 75M97 111L96 92M97 111L120 113"/>
+</g>
+<path d="M79 137Q93 114 113 94" stroke="#459b67" stroke-width="3.2" stroke-linecap="round"/>
+<path d="M63 51V38Q63 31 70 31H84M160 31H174Q181 31 181 38V51M63 121V134Q63 141 70 141H84M160 141H174Q181 141 181 134V121" stroke="#70b393" stroke-width="2.6" stroke-linecap="round"/>
+<path d="M33 78h178" stroke="#167c56" stroke-width="1.3" stroke-dasharray="3 4" opacity=".45"/>
+<circle cx="213" cy="78" r="3" fill="#7bbb93"/><circle cx="31" cy="78" r="3" fill="#7bbb93"/>
+<circle cx="196" cy="54" r="3" fill="#acd39a"/><circle cx="47" cy="115" r="4" fill="#c0dfaf"/>
+</svg>
