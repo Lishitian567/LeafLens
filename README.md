@@ -3,7 +3,7 @@
 **基于注意力机制与迁移学习的农作物叶片病害细粒度识别方法研究**  
 计算机视觉课程 · 第 9 组　|　14 种作物　·　38 个分类标签　·　9 个可选模型
 
-[在线体验](http://47.117.55.99:7860)　·　[实验补充材料 PDF](docs/supplement.pdf)　·　[本地运行](weights/README.md)　·　[复现实验](data/README.md)　·　[原始指标](experiments/metrics.csv)
+[在线体验](http://47.117.55.99:7860)　·　[实验补充材料 PDF](docs/supplement.pdf)　·　[模型下载](https://github.com/Lishitian567/LeafLens/releases/tag/v5.2)　·　[本地运行](weights/README.md)　·　[复现实验](data/README.md)　·　[原始指标](experiments/metrics.csv)
 
 ![叶鉴识别结果与关注区域](docs/diagnosis.png)
 
@@ -62,4 +62,4 @@ PlantVillage 全量任务共 38 类，主指标为 Macro-F1。每个方法列出
 | 如何改善真实场景表现？ | [混合训练](scripts/train_field.py) · [验证记录](experiments/field_v2/validation.json) · [两版测试结果](experiments/field_v2/comparison.json) |
 | 网页如何给出解释？ | [网页入口](src/app.py) · [图片检查](src/photo_guard.py) · [Grad-CAM](src/gradcam.py) · [测试](tests/) |
 
-[数据、图片及参考项目署名](SOURCES.md)　·　[在线演示二维码](docs/demo.png)
+[数据、图片及参考项目署名](SOURCES.md)　·　[在线演示二维码](docs/demo.png)　·　[仓库二维码](docs/github.png)

@@ -1,11 +1,11 @@
 # 运行叶鉴
 
-只看网页可直接访问 [在线演示](http://47.117.55.99:7860)。Git 源码不含模型。下面的文件由项目组单独提供，尚未设置公开下载链接。只加载来自可信来源的权重。
+只看网页可直接访问 [在线演示](http://47.117.55.99:7860)。Git 源码不含模型。请从 [GitHub Releases](https://github.com/Lishitian567/LeafLens/releases/tag/v5.2) 选择所需文件，下载后可对照 [SHA256SUMS](SHA256SUMS) 校验。只加载来自可信来源的权重。
 
 | 文件 | 用法 |
 |---|---|
 | LeafLens-weights.zip | 配合本仓库使用。解压到根目录，应看到 weights/field_v2.pth 等 9 个权重和 results/leaf_guard/reference.pt |
-| field_v2.pth | 单独用于命令行，放到 weights/ 下。只包含推理参数 |
+| [field_v2.pth](https://github.com/Lishitian567/LeafLens/releases/download/v5.2/field_v2.pth) | 单独用于命令行，放到 weights/ 下。只包含推理参数 |
 | leaflens-5.2.zip | 独立部署包，自带模型和预训练缓存。解压后进入 leaflens-5.2，安装包内依赖，在 Linux 执行 bash start.sh 后打开 http://127.0.0.1:17860 |
 
 ## 源码运行
